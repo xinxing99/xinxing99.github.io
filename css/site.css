@@ -93,3 +93,12 @@ h3{font-size:19px;font-weight:600;margin-bottom:8px}
   .team-section .row{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:460px){.team-section .row{grid-template-columns:1fr}}
+
+/* ---------- teaching: course list ---------- */
+.prose ul.courses{list-style:none;margin:0;padding:0}
+.courses li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;align-items:start;padding:11px 0;margin:0;border-bottom:1px solid #F1F5F9}
+.courses li:last-child{border-bottom:0;padding-bottom:0}
+.term{justify-self:start;font-size:13.5px;font-weight:700;color:var(--accent);background:var(--tint);border:1px solid #E3D8FB;border-radius:999px;padding:3px 12px;white-space:nowrap;margin-top:2px}
+.course{font-size:17.5px;font-weight:600;color:var(--ink);line-height:1.4}
+.where{font-size:15px;color:var(--muted)}
+@media (max-width:460px){.courses li{grid-template-columns:1fr;gap:6px}}
