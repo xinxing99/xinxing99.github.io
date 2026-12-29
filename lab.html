@@ -5,370 +5,206 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Xin Xing">
   <meta name="description" content="Personal website of Xin Xing, Assistant Professor in Computer Science at UNO.">
-  <meta name="keywords" content="Computer Vision, Deep Learning, Machine Learning, Medical Imaging">
-
   <title>Xin Xing</title>
   <link rel="icon" type="image/svg+xml" href="images/xvision_logo.svg">
   <link rel="icon" type="image/x-icon" href="images/xvision_logo.ico">
   <link rel="apple-touch-icon" href="images/xvision_logo_180.png">
-
-  <!-- ✅ Bootstrap 5.3.3 via jsDelivr -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
-
-  <!-- ✅ Font Awesome 6.0.0-beta3 via jsDelivr -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.0.0-beta3/css/all.min.css">
-
-  <!-- ✅ Google Fonts with fallback -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
-  </noscript>
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-    <style>
-        body {
-            font-family: 'Roboto', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans', 'sans-serif', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
-        }
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/xvision_logo.svg" alt="">Xin Xing</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#news">News</a>
+      <a href="index.html#awards">Awards</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="services.html">Services</a>
+      <a class="active" href="lab.html">X-Vision Lab</a>
+    </nav>
+  </div>
+</header>
 
-        .heading {
-            word-wrap: break-word;
-            font-family: 'Poppins', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Arial', 'Noto Sans', 'sans-serif', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
-            font-size: 32px;
-            font-weight: bold;
-            margin-bottom: 10px;
-            white-space: nowrap;
-        }
+<main class="wrap">
 
-        .info-text {
-            margin-bottom: 10px;
-        }
+  <div class="page-title" id="join-lab">
+    <h1>X-Vision Lab</h1>
+  </div>
 
-        .university-color {
-            color: #0033A0;
-        }
+  <img class="banner" src="images/PKI.jpg" alt="PKI building image">
 
-        .link-list a {
-            margin-right: 5px;
-        }
+  <section class="card tint prose">
+        <p><strong class="hl">We are actively seeking for new members at all levels to join our Lab! We have a supportive culture where you can do impactful research, learn new skills, and achieve your personal goals. </strong></p>
 
-        .content-spacing {
-            margin-top: 30px;
-            /*margin-left: 20px;*/
-        }
+        <div>
+            <strong>Ph.D./Master Students (several fully funded GA positions are currently available</u>):</strong>
+            <ul>
+                <li>I am always looking for self-motivated students to join my lab. The Ph.D. program is typically a four- to five-year journey that requires full commitment to conducting impactful research.</li>
+                <li>More information regarding to <a href="https://www.unomaha.edu/college-of-information-science-and-technology/computer-science/prospective-students/graduate-programs.php" target="_blank">Graduate Programs of Computer Science</a> is here.</li>
+                <li> Anticipated Start Date: Spring/Fall semester </li>
+                <li> Deadline: I strongly encourage you to submit your application as early as possible if you want to work with me.</li>
+            </ul>
+        </div>
 
-        .headshot {
-            max-width: 110%;
-            max-height: 110%;
-            margin: 0 auto;
-        }
+        <div>
+            <strong>Research Interns (flexible term, any time):</strong>
+            <ul>
+                <li>We welcome both <b>undergraduate and graduate interns</b> from UNO and other institutions.</li>
+                <!--<li><b>Remote intern</b> options are available for students who are not enrolled in UNO.</li> -->
+                <li>The goal of a research internship is to design a project that aligns with both my lab’s goals and your interests, and that you can lead toward a publication.</li>
+            </ul>
+        </div>
 
-        a {
-            color: #2B5597;
-        }
+    <p><strong class="hl">How to contact?</strong> If you are interested in joining our lab, please email your intent (e.g., Ph.D./Master application, research internship, independent study project, visiting scholar, etc.) to me, along with your CV, transcripts (for students), statements, publications (if any), and any other materials that you believe will help me understand your background. </p>
+  </section>
 
-        .navbar-toggler-icon {
-            filter: brightness(0) invert(1);
-        }
+  <section class="card team">
+    <h3 class="text-center">Our Team</h3>
+        <!--
+        <p><strong>Lab Director</strong></p>
+        <div class="team-section">
+            <div class="row">
 
+                <div class="col-md-4 col-sm-6 team-member">
+                    <img src="images/Xin.jpg" alt="xxing" class="team-img">
+                    <h3><a href="https://xinxing99.github.io/">Xin Xing, Ph.D.</a></h3>
+                    <p>Principal Investigator</p>
+                    <p class="member-status">Assistant Professor</p>
+                </div>
 
-        .team-img-placeholder {
-            background: #e3eef6;
-            color: #0033A0;
-            font-size: 56px;
-            font-weight: bold;
-            line-height: 180px;
-            text-align: center;
-        }
+            </div>
+        </div>
+        -->
+       <!-- <hr> -->
+        <p><strong>Current Members</strong>: We are actively seeking for new members at all levels to join our team!  </p>
 
-        .member-category {
-            margin-top: 30px;
-            padding-bottom: 6px;
-            border-bottom: 2px solid #0ABAB5;
-            font-weight: bold;
-            color: #0033A0;
-        }
-
-        .team-section {
-            text-align: center;
-            margin-top: 25px;
-        }
-
-        /* Add this to your CSS file */
-        .team-img {
-        width: 180px;         /* Set your desired width */
-        height: 180px;        /* Set your desired height */
-        object-fit: cover;    /* Crop and center the image */
-        object-position: center;
-        border-radius: 50%;   /* Optional: make it circular */
-        display: block;
-        margin: 0 auto;       /* Center the image horizontally */
-        }
-
-        .team-member {
-            margin-bottom: 30px;
-        }
-
-        .team-member h3 {
-            font-size: 20px; /* Adjust this value as needed */
-        }
-
-        .team-member p {
-            margin-bottom: 5px; /* Reduce the bottom margin */
-        }
-
-        .member-status {
-            font-style: italic;
-            color: #666; /* You can change this color to suit your design */
-        }
-
-        .sponsors-section {
-        padding: 2rem 0;
-        text-align: center;
-        }
-        .sponsor-logos {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-        .sponsor-logo {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            width: 200px;
-            height: 100px;
-        }
-        .sponsor-img {
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: contain;
-        }
-    </style>
-
-    <!-- Navigation -->
-    <div id="navbar"></div>
-
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            fetch('navbar.html?cacheBust=' + new Date().getTime())
-            .then(response => response.text())
-            .then(content => {
-                document.getElementById('navbar').innerHTML = content;
-            });
-        });
-    </script>
-
-    <div class="container">
+        <!-- ===== Ph.D. Students ===== -->
+        <h5 class="member-category">Ph.D. Students</h5>
+        <div class="team-section">
         <div class="row">
-            <!-- Entries Column -->
-            <div class="col-md-9 col-xs-12 content-spacing">
-                <div class="col">
-                    <h3 id="join-lab">
-                         X-Vision Lab
-                    </h3>
-                    <div style="margin-bottom: 20px;">
-                        <img src="images/PKI.jpg" alt="PKI building image" style="width: 100%; max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                    </div>
-                    
-                    <p><strong style="color:#0ABAB5;">We are actively seeking for new members at all levels to join our Lab! We have a supportive culture where you can do impactful research, learn new skills, and achieve your personal goals. </strong></p>
 
-                    <div style="margin-left: 20px; margin-bottom: 15px;">
-                        <strong>Ph.D./Master Students (several fully funded GA positions are currently available</u>):</strong>
-                        <ul style="margin-left: 20px;">
-                            <li>I am always looking for self-motivated students to join my lab. The Ph.D. program is typically a four- to five-year journey that requires full commitment to conducting impactful research.</li>
-                            <li>More information regarding to <a href="https://www.unomaha.edu/college-of-information-science-and-technology/computer-science/prospective-students/graduate-programs.php" target="_blank">Graduate Programs of Computer Science</a> is here.</li>
-                            <li> Anticipated Start Date: Spring/Fall semester </li>
-                            <li> Deadline: I strongly encourage you to submit your application as early as possible if you want to work with me.</li>
-                        </ul>
-                    </div>
+            <!-- Team Member -->
+            <div class="col-md-4 col-sm-6 team-member">
+                <img src="images/members/Scott.jpg" alt="Scott Faust" class="team-img">
+                <h3><a href="https://drfaustest.github.io/" target="_blank">Scott Faust</a></h3>
+                <p>Research: Medical Image Segmentation</p>
+                <p class="member-status"><strong>Ph.D. Student in Computer Science (Spring 2027&ndash;)</strong></p>
+            </div>
 
-                    <div style="margin-left: 20px; margin-bottom: 15px;">
-                        <strong>Research Interns (flexible term, any time):</strong>
-                        <ul style="margin-left: 20px;">
-                            <li>We welcome both <b>undergraduate and graduate interns</b> from UNO and other institutions.</li>
-                            <!--<li><b>Remote intern</b> options are available for students who are not enrolled in UNO.</li> -->
-                            <li>The goal of a research internship is to design a project that aligns with both my lab’s goals and your interests, and that you can lead toward a publication.</li>
-                        </ul>
-                    </div>
+            <!-- Team Member -->
+            <div class="col-md-4 col-sm-6 team-member">
+                <img src="images/members/John.jpg" alt="John Cannatella" class="team-img">
+                <h3>John Cannatella, M.D.</h3>
+                <p>Research: Deep Learning for Hematopathology &amp; Digital Pathology</p>
+                <p class="member-status"><strong>Ph.D. Student</strong></p>
+                <p class="member-status">Co-advised with <a href="https://labs.utsouthwestern.edu/ghersi-lab/people" target="_blank">Dr. Dario Ghersi</a> (UT Southwestern)</p>
+            </div>
 
-                <p><strong style="color:0ABAB5;">How to contact?</strong> If you are interested in joining our lab, please email your intent (e.g., Ph.D./Master application, research internship, independent study project, visiting scholar, etc.) to me, along with your CV, transcripts (for students), statements, publications (if any), and any other materials that you believe will help me understand your background. </p>
+            <!-- Team Member (photo to be added: replace the placeholder div with <img src="images/members/Deborah.jpg" alt="Deborah Asamoah" class="team-img">) -->
+            <div class="col-md-4 col-sm-6 team-member">
+                <div class="team-img team-img-placeholder">DA</div>
+                <h3>Deborah Asamoah</h3>
+                <p class="member-status"><strong>Ph.D. Student</strong></p>
+            </div>
 
+        </div>
+        </div>
 
+        <!-- ===== Master Students ===== -->
+        <h5 class="member-category">Master Students</h5>
+        <div class="team-section">
+        <div class="row">
 
+            <!-- Team Member -->
+            <div class="col-md-4 col-sm-6 team-member">
+                <img src="images/members/Pranjal.jpg" alt="Pranjal Khadka" class="team-img">
+                <h3><a href="https://pranzalkhadka.github.io/resume/" target="_blank">Pranjal Khadka</a></h3>
+                <p>Research: Wearable Sensors &amp; Machine Learning for Dementia Care</p>
+                <p class="member-status"><strong>Master Student in Computer Science (Fall 2026&ndash;)</strong></p>
+                <!-- <p class="member-status">email: ...@unomaha.edu</p> -->
+            </div>
 
-                </div>
+            <!-- Team Member (photo/website to be added: replace the placeholder div with <img src="images/members/Sean.jpg" alt="Sean Snider" class="team-img">, and wrap the name in <a href="...">) -->
+            <div class="col-md-4 col-sm-6 team-member">
+                <img src="images/members/SeanSnider.jpeg" alt="SeanSnider" class="team-img">
+                <h3><a href="https://www.linkedin.com/in/ssnider5" target="_blank">Sean Snider</a></h3>
+                <p>Research: Generative AI for Medical Imaging</p>
+                <p class="member-status"><strong>Master Student in Computer Science </strong></p>
+            </div>
 
-                <hr>
-                <h3 class="text-center">Our Team</h3>
-                <!--
-                <p><strong>Lab Director</strong></p>
-                <div class="team-section">
-                    <div class="row">
+        </div>
+        </div>
 
-                        <div class="col-md-4 col-sm-6 team-member">
-                            <img src="images/Xin.jpg" alt="xxing" class="team-img">
-                            <h3><a href="https://xinxing99.github.io/">Xin Xing, Ph.D.</a></h3>
-                            <p>Principal Investigator</p>
-                            <p class="member-status">Assistant Professor</p>
-                        </div>
+        <!-- ===== Undergraduate Students ===== -->
+        <h5 class="member-category">Undergraduate Students</h5>
+        <div class="team-section">
+        <div class="row">
 
-                    </div>
-                </div>
-                -->
-               <!-- <hr> -->
-                <p><strong>Current Members</strong>: We are actively seeking for new members at all levels to join our team!  </p>
+            <!-- Team Member (photo/website to be added: replace the placeholder div with <img src="images/members/Hazel.jpg" alt="Hazel Ho" class="team-img">, and wrap the name in <a href="..." target="_blank">) -->
+            <div class="col-md-4 col-sm-6 team-member">
+                <div class="team-img team-img-placeholder">HH</div>
+                <h3>Hazel Ho</h3>
+                <p>Research: Deep Learning for Medical Imaging</p>
+                <p class="member-status"><strong>Undergraduate Student in Computer Science</strong></p>
+            </div>
 
-                <!-- ===== Ph.D. Students ===== -->
-                <h5 class="member-category">Ph.D. Students</h5>
-                <div class="team-section">
-                <div class="row">
+        </div>
+        </div>
 
-                    <!-- Team Member -->
-                    <div class="col-md-4 col-sm-6 team-member">
-                        <img src="images/members/Scott.jpg" alt="Scott Faust" class="team-img">
-                        <h3><a href="https://drfaustest.github.io/" target="_blank">Scott Faust</a></h3>
-                        <p>Research: Medical Image Segmentation</p>
-                        <p class="member-status"><strong>Ph.D. Student in Computer Science (Spring 2027&ndash;)</strong></p>
-                    </div>
+        <!-- ===== Research Interns ===== -->
+        <h5 class="member-category">Research Interns</h5>
+        <div class="team-section">
+        <div class="row">
 
-                    <!-- Team Member -->
-                    <div class="col-md-4 col-sm-6 team-member">
-                        <img src="images/members/John.jpg" alt="John Cannatella" class="team-img">
-                        <h3>John Cannatella, M.D.</h3>
-                        <p>Research: Deep Learning for Hematopathology &amp; Digital Pathology</p>
-                        <p class="member-status"><strong>Ph.D. Student</strong></p>
-                        <p class="member-status">Co-advised with <a href="https://labs.utsouthwestern.edu/ghersi-lab/people" target="_blank">Dr. Dario Ghersi</a> (UT Southwestern)</p>
-                    </div>
+           <!-- Team Member -->
+            <div class="col-md-4 col-sm-6 team-member">
+                <img src="images/members/JMiligan.jpg" alt="Jonathan Milligan" class="team-img">
+                <h3><a href="https://jonathansm.com">Jonathan Milligan</a></h3>
+                <p>Research: Foundation Model on Medical Segmentation</p>
+                <p class="member-status"><strong>Intern, Undergraduate student in University of Nebraska Lincoln (UNL)</strong></p>
+                <p class="member-status">email: jmilligan8@huskers.unl.edu</p>
+            </div>
+          <!--Team Member -->
+            <div class="col-md-4 col-sm-6 team-member">
+                <img src="images/members/YTT.jpg" alt="Yusuf Taha Tüten" class="team-img">
+                <h3><a href="https://www.linkedin.com/in/yusuf-taha-tüten">Yusuf Taha Tüten</a></h3>
+                <p>Research: Efficient AI</p>
+                <p class="member-status"><strong>Research Intern, Master student in Istanbul Technical University (ITU)</strong></p>
+                <p class="member-status">email: tuten25@itu.edu.tr</p>
+            </div>
 
-                    <!-- Team Member (photo to be added: replace the placeholder div with <img src="images/members/Deborah.jpg" alt="Deborah Asamoah" class="team-img">) -->
-                    <div class="col-md-4 col-sm-6 team-member">
-                        <div class="team-img team-img-placeholder">DA</div>
-                        <h3>Deborah Asamoah</h3>
-                        <p class="member-status"><strong>Ph.D. Student</strong></p>
-                    </div>
+            <!-- Add more interns here -->
+        </div>
+        </div>
 
-                </div>
-                </div>
+    <!-- <hr>
+    <h3 class="text-center">Alumni</h3>
+    <p class="text-center">We greatly appreciate the contributions of our past members:</p>
 
-                <!-- ===== Master Students ===== -->
-                <h5 class="member-category">Master Students</h5>
-                <div class="team-section">
-                <div class="row">
+    <div style="text-align: left; margin: 20px;">
+        <a href="https://thl-leo.vercel.app/">Leo Lee</a> - ML/Database System - Master Student (ltlee@usc.edu) <br>
+    </div> -->
 
-                    <!-- Team Member -->
-                    <div class="col-md-4 col-sm-6 team-member">
-                        <img src="images/members/Pranjal.jpg" alt="Pranjal Khadka" class="team-img">
-                        <h3><a href="https://pranzalkhadka.github.io/resume/" target="_blank">Pranjal Khadka</a></h3>
-                        <p>Research: Wearable Sensors &amp; Machine Learning for Dementia Care</p>
-                        <p class="member-status"><strong>Master Student in Computer Science (Fall 2026&ndash;)</strong></p>
-                        <!-- <p class="member-status">email: ...@unomaha.edu</p> -->
-                    </div>
+    <!-- <hr>
+    <div class="sponsors-section">
+        <h3 class="text-center">Our Sponsors</h3>
+        <div class="sponsor-logos">
+            <div class="sponsor-logo">
+                <img src="images/sponsors/NSF-Symbol.webp" alt="National Science Foundation" class="sponsor-img">
+            </div>
+            <div class="sponsor-logo">
+                <img src="images/sponsors/amazon.webp" alt="Amazon" class="sponsor-img">
+            </div>
+        </div>
+    </div> -->
+  </section>
 
-                    <!-- Team Member (photo/website to be added: replace the placeholder div with <img src="images/members/Sean.jpg" alt="Sean Snider" class="team-img">, and wrap the name in <a href="...">) -->
-                    <div class="col-md-4 col-sm-6 team-member">
-                        <img src="images/members/SeanSnider.jpeg" alt="SeanSnider" class="team-img">
-                        <h3><a href="https://www.linkedin.com/in/ssnider5" target="_blank">Sean Snider</a></h3>
-                        <p>Research: Generative AI for Medical Imaging</p>
-                        <p class="member-status"><strong>Master Student in Computer Science </strong></p>
-                    </div>
+</main>
 
-                </div>
-                </div>
-
-                <!-- ===== Undergraduate Students ===== -->
-                <h5 class="member-category">Undergraduate Students</h5>
-                <div class="team-section">
-                <div class="row">
-
-                    <!-- Team Member (photo/website to be added: replace the placeholder div with <img src="images/members/Hazel.jpg" alt="Hazel Ho" class="team-img">, and wrap the name in <a href="..." target="_blank">) -->
-                    <div class="col-md-4 col-sm-6 team-member">
-                        <div class="team-img team-img-placeholder">HH</div>
-                        <h3>Hazel Ho</h3>
-                        <p>Research: Deep Learning for Medical Imaging</p>
-                        <p class="member-status"><strong>Undergraduate Student in Computer Science</strong></p>
-                    </div>
-
-                </div>
-                </div>
-
-                <!-- ===== Research Interns ===== -->
-                <h5 class="member-category">Research Interns</h5>
-                <div class="team-section">
-                <div class="row">
-
-                   <!-- Team Member -->
-                    <div class="col-md-4 col-sm-6 team-member">
-                        <img src="images/members/JMiligan.jpg" alt="Jonathan Milligan" class="team-img">
-                        <h3><a href="https://jonathansm.com">Jonathan Milligan</a></h3>
-                        <p>Research: Foundation Model on Medical Segmentation</p>
-                        <p class="member-status"><strong>Intern, Undergraduate student in University of Nebraska Lincoln (UNL)</strong></p>
-                        <p class="member-status">email: jmilligan8@huskers.unl.edu</p>
-                    </div>
-                  <!--Team Member -->
-                    <div class="col-md-4 col-sm-6 team-member">
-                        <img src="images/members/YTT.jpg" alt="Yusuf Taha Tüten" class="team-img">
-                        <h3><a href="https://www.linkedin.com/in/yusuf-taha-tüten">Yusuf Taha Tüten</a></h3>
-                        <p>Research: Efficient AI</p>
-                        <p class="member-status"><strong>Research Intern, Master student in Istanbul Technical University (ITU)</strong></p>
-                        <p class="member-status">email: tuten25@itu.edu.tr</p>
-                    </div> 
-
-                    <!-- Add more interns here -->
-                </div>
-                </div>
-
-            <!-- <hr>
-            <h3 class="text-center">Alumni</h3>
-            <p class="text-center">We greatly appreciate the contributions of our past members:</p>
-
-            <div style="text-align: left; margin: 20px;">
-                <a href="https://thl-leo.vercel.app/">Leo Lee</a> - ML/Database System - Master Student (ltlee@usc.edu) <br>
-            </div> -->
-
-            <!-- <hr>
-            <div class="sponsors-section">
-                <h3 class="text-center">Our Sponsors</h3>
-                <div class="sponsor-logos">
-                    <div class="sponsor-logo">
-                        <img src="images/sponsors/NSF-Symbol.webp" alt="National Science Foundation" class="sponsor-img">
-                    </div>
-                    <div class="sponsor-logo">
-                        <img src="images/sponsors/amazon.webp" alt="Amazon" class="sponsor-img">
-                    </div>
-                </div>
-            </div> -->
-
-    <!--Insert footer-->
-    <div id="myFooter"></div>
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            fetch('footer.html?cacheBust=' + new Date().getTime())
-            .then(response => response.text())
-            .then(content => {
-                document.getElementById('myFooter').innerHTML = content;
-            })
-            .catch(error => {
-                console.error('Error loading footer:', error);
-                document.getElementById('myFooter').innerHTML = '<p>Error loading footer. Please host on a server.</p>';
-            });
-        });
-    </script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            fetch('navbar.html?cacheBust=' + new Date().getTime())
-            .then(response => response.text())
-            .then(content => {
-                document.getElementById('navbar').innerHTML = content;
-            });
-        });
-    </script>
+<footer class="site-footer">
+  <div class="wrap">&copy; 2026 Xin Xing &middot; X-Vision Lab, University of Nebraska Omaha</div>
+</footer>
 </body>
 </html>
